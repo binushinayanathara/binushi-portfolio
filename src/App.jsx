@@ -171,7 +171,7 @@ function App() {
                 width: "min(100%, 390px)",
                 aspectRatio: "4 / 5",
                 objectFit: "cover",
-                objectPosition: "center",
+                objectPosition: "center top",
                 borderRadius: "28px",
                 position: "relative",
                 zIndex: 2,
@@ -286,35 +286,6 @@ function App() {
                   >
                     View Project <ExternalLink size={16} />
                   </a>
-                </article>
-              );
-            })}
-          </div>
-        </section>
-
-        <section className="section" id="community">
-          <div className="section-heading">
-            <p className="eyebrow">BEYOND THE CLASSROOM</p>
-            <h2>
-              Community <span>Involvement</span>
-            </h2>
-          </div>
-
-          <div className="skills-grid">
-            {communities.map((item, index) => {
-              const Icon = item.icon;
-
-              return (
-                <article className="skill-card" key={item.name}>
-                  <div className="project-icon">
-                    <Icon size={24} />
-                  </div>
-                  <span className="skill-number">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <h3>{item.name}</h3>
-                  <p className="experience-type">{item.role}</p>
-                  <p>{item.description}</p>
                 </article>
               );
             })}
